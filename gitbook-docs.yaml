@@ -1,0 +1,13 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+version: 1
+site:
+  title: Kilohintalaskuri
+  structure:
+    - type: space
+      key: space-kilohintalaskuri
+      title: Kilohintalaskuri
+      path: kilohintalaskuri
+      default: true
+      content:
+        directory: ./
+        language: fi
